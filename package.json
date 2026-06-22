@@ -1,0 +1,26 @@
+{
+  "name": "graphql-express-node",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/therafiali/graphql-express-node#readme",
+  "bugs": {
+    "url": "https://github.com/therafiali/graphql-express-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/therafiali/graphql-express-node.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev" : "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.1"
+  }
+}
